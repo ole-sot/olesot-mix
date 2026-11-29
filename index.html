@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Олег Сотников — сведение музыки</title>
+<meta name="theme-color" content="#fbfaf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#12110f" media="(prefers-color-scheme: dark)">
+<meta name="description" content="Сведение треков, EP и альбомов: детали, объём, баланс и музыкальность. Примеры работ, отзывы, условия и сроки.">
+<link rel="preload" href="fonts/onest-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/source-serif-4-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* Шрифты размещены на сайте (папка fonts). Подмножества грузятся только если символы нужны на странице. */
+@font-face{font-family:"Onest";font-style:normal;font-weight:100 900;font-display:block;src:url(fonts/onest-cyrillic-wght-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Onest";font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/onest-latin-ext-wght-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Onest";font-style:normal;font-weight:100 900;font-display:block;src:url(fonts/onest-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Source Serif 4";font-style:normal;font-weight:200 900;font-display:block;src:url(fonts/source-serif-4-cyrillic-wght-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Source Serif 4";font-style:normal;font-weight:200 900;font-display:swap;src:url(fonts/source-serif-4-latin-ext-wght-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Source Serif 4";font-style:normal;font-weight:200 900;font-display:block;src:url(fonts/source-serif-4-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Source Serif 4";font-style:italic;font-weight:200 900;font-display:swap;src:url(fonts/source-serif-4-cyrillic-wght-italic.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Source Serif 4";font-style:italic;font-weight:200 900;font-display:swap;src:url(fonts/source-serif-4-latin-wght-italic.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{color-scheme:light dark;--paper:#fbfaf8;--ink:#14120f;--blue:#1d3bff;--accent:#1d3bff;--panel:#14120f;--mute:#6b6862;--rule:#d9d6cf;
+--serif:"Source Serif 4",Georgia,"Times New Roman",serif;--sans:"Onest","Helvetica Neue",Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root{--paper:#12110f;--ink:#f2efe9;--accent:#8a9cff;--panel:#1c1a17;--mute:#a29e95;--rule:#35322d}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--paper);color:var(--ink);font:17px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1200px;margin:0 auto;padding-inline:28px}
+h1,h2,h3{font-family:var(--serif);font-weight:700;letter-spacing:-.015em}
+
+/* header: имя, статус, меню-оглавление */
+.top{position:sticky;top:0;z-index:20;background:var(--paper)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:64px}
+.who{font-family:var(--serif);font-weight:700;font-size:22px;text-decoration:none}
+.avail{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--mute)}
+.avail.idle i{display:none}
+.avail i{width:9px;height:9px;border-radius:50%;background:#1aa34a;flex:none}
+.mb{font:600 15px var(--sans);background:none;border:0;cursor:pointer;display:flex;align-items:center;gap:10px;padding:8px 0;color:var(--ink)}
+.mb b{display:block;width:26px;height:8px;border-top:2px solid currentColor;border-bottom:2px solid currentColor}
+#toc{position:fixed;inset:0;z-index:30;background:var(--blue);color:#fff;overflow:auto;padding:0 0 40px}
+#toc[hidden]{display:none}
+#toc .bar{display:flex;justify-content:space-between;align-items:center;height:64px}
+#toc .mb{color:#fff}
+#toc ul{list-style:none;margin-top:28px}
+#toc li a{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:baseline;text-decoration:none;padding:14px 0;border-top:1px solid rgba(255,255,255,.35)}
+#toc li a:hover strong{text-decoration:underline}
+#toc strong{font-family:var(--serif);font-size:clamp(30px,5vw,56px);line-height:1.05}
+#toc span{font-size:15px;opacity:.85}
+
+/* hero */
+.hero{padding-block:72px 64px}
+.hero h1{font-size:clamp(40px,7vw,96px);line-height:1;max-width:15ch}
+.hero p{margin-top:24px;max-width:44ch;font-size:19px;color:var(--mute)}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+.btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font-weight:600;padding:14px 26px;border-radius:999px;transition:background .15s}
+.btn:hover{background:var(--ink);color:var(--paper)}
+.btn.alt{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.btn.alt:hover{background:var(--ink);color:var(--paper)}
+
+section{padding:76px 0;border-top:1px solid var(--ink)}
+.sh{display:flex;justify-content:space-between;align-items:baseline;gap:20px;flex-wrap:wrap;margin-bottom:44px}
+.sh h2{font-size:clamp(34px,5vw,64px);line-height:1}
+.sh span{color:var(--mute);font-size:15px}
+
+/* работы */
+.records{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px 28px}
+.rec{display:block;text-decoration:none}
+.art{aspect-ratio:1;position:relative;overflow:hidden;background:var(--panel)}
+.art img{width:100%;height:100%;object-fit:cover;display:block}
+.art::after{content:"";position:absolute;inset:0;background:linear-gradient(125deg,rgba(255,255,255,.28),rgba(255,255,255,0) 42%);pointer-events:none}
+.rec:nth-child(3n+1) .art{background:var(--blue)}
+.rec:nth-child(3n+2) .art{background:#2b2924}
+.rec:nth-child(3n) .art{background:#e6e2d9}
+.rec h3{font-size:26px;line-height:1.15;margin-top:14px}
+.rec .meta{color:var(--mute);font-size:15px;margin-top:2px}
+.rec .note{font-size:15px;margin-top:8px}
+a.art{display:block}
+.records .rec:first-child{grid-column:1/-1;display:grid;grid-template-columns:calc((100% - 56px)/3) 1fr;gap:28px;align-items:center}
+.records .rec:first-child h3{font-size:clamp(30px,4vw,52px);line-height:1.05;margin-top:0}
+.records .rec:first-child .meta{font-size:17px;margin-top:10px}
+.records .rec:first-child .note{font-size:18px}
+.records .rec:first-child .det{font-size:15px;max-width:48ch}
+.rec .det{font-size:14px;color:var(--mute);margin-top:6px}
+.rec .links{display:flex;gap:18px;flex-wrap:wrap;margin-top:12px}
+.rec .links a{font-size:14px;font-weight:600;color:var(--accent);text-decoration:none;border-bottom:2px solid transparent}
+.rec .links a:hover{border-bottom-color:var(--accent)}
+.rec .go{display:inline-block;margin-top:10px;font-size:14px;font-weight:600;color:var(--accent);border-bottom:2px solid transparent}
+.rec:hover .go{border-bottom-color:var(--accent)}
+
+/* видео */
+.videos{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:44px 28px}
+.frame{position:relative;aspect-ratio:16/9;background:var(--panel);overflow:hidden}
+.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.frame:not(.on)::after{content:"";position:absolute;inset:0;background:linear-gradient(125deg,rgba(255,255,255,.22),rgba(255,255,255,0) 42%);pointer-events:none}
+.pb{position:absolute;inset:0;width:100%;height:100%;border:0;background:linear-gradient(160deg,#2b2f4a,#0c0d12);color:#fff;cursor:pointer;display:grid;place-items:center;padding:0}
+.pb.has-img{background:none}
+.pb span{position:relative;z-index:1;width:68px;height:68px;border-radius:50%;background:var(--blue);display:grid;place-items:center;font-size:22px;padding-left:4px;transition:background .15s,color .15s}
+.pb:hover span{background:#fff;color:#14120f}
+.vid.empty .pb{cursor:default}
+.vid.empty .pb:hover span{background:var(--blue);color:#fff}
+
+/* до / после */
+.ab{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center}
+.ab h3{font-size:clamp(28px,3.4vw,42px);line-height:1.1}
+.ab p{margin-top:14px;color:var(--mute);max-width:40ch}
+.player{background:var(--panel);color:#fff;padding:28px}
+.seg{display:inline-flex;border-radius:999px;box-shadow:inset 0 0 0 2px #fff;overflow:hidden}
+.seg button{font:600 15px var(--sans);color:#fff;background:none;border:0;padding:10px 24px;cursor:pointer}
+.seg button[aria-pressed=true]{background:#fff;color:#14120f}
+.ctrl{display:flex;align-items:center;gap:18px;margin-top:24px}
+.play{flex:none;width:56px;height:56px;border-radius:50%;border:0;background:var(--blue);color:#fff;cursor:pointer;font-size:18px}
+.play:hover{background:#fff;color:#14120f}
+.ctrl input{flex:1;accent-color:#fff;min-width:0}
+.player small{display:block;margin-top:14px;color:#a8a49b;font-size:13px}
+
+/* отзывы */
+.quotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px}
+.q{border-top:3px solid var(--accent);padding-top:18px}
+.q p{font-family:var(--serif);font-style:italic;font-size:clamp(21px,2.2vw,26px);line-height:1.4}
+.q cite{display:block;font-style:normal;margin-top:16px;font-size:15px;color:var(--mute)}
+.q cite b{color:var(--ink);font-weight:600}
+.q cite a{color:var(--accent)}
+
+/* процесс */
+.steps{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;counter-reset:s}
+.steps li{counter-increment:s;border-top:3px solid var(--ink);padding-top:16px}
+.steps li::before{content:counter(s);font-family:var(--serif);font-weight:700;font-size:44px;line-height:1;color:var(--accent);display:block;margin-bottom:10px}
+.steps h3{font-size:22px;margin-bottom:6px}
+.steps p{color:var(--mute);font-size:16px}
+
+/* цены */
+.price{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.price div{border:2px solid var(--ink);padding:28px;display:flex;flex-direction:column;gap:10px}
+.price h3{font-size:26px}
+.price .sum{font-family:var(--serif);font-weight:700;font-size:38px;line-height:1;color:var(--accent)}
+.price p{color:var(--mute);font-size:16px}
+.price ul{list-style:none;font-size:16px}
+.price li{padding:6px 0;border-top:1px solid var(--rule)}
+.fine{margin-top:20px;color:var(--mute);font-size:15px}
+
+/* подготовка и FAQ */
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px}
+.two h2{font-size:clamp(30px,4vw,48px);line-height:1.05}
+.check{list-style:none}
+.check li{padding:12px 0 12px 34px;border-top:1px solid var(--rule);position:relative}
+.check li::before{content:"";position:absolute;left:2px;top:19px;width:14px;height:8px;border-left:3px solid var(--accent);border-bottom:3px solid var(--accent);transform:rotate(-45deg)}
+details{border-top:1px solid var(--rule);padding:16px 0}
+details:last-child{border-bottom:1px solid var(--rule)}
+summary{cursor:pointer;font-family:var(--serif);font-weight:600;font-size:21px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--accent);font-size:26px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin-top:10px;color:var(--mute);max-width:60ch}
+
+/* обо мне */
+.about{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:56px;align-items:center}
+.about .ph{position:relative;aspect-ratio:4/5;background:#2a2d3a;overflow:hidden}
+.about .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.about .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(125deg,rgba(255,255,255,.22),rgba(255,255,255,0) 42%);pointer-events:none}
+.about p{font-family:var(--serif);font-size:clamp(19px,2vw,24px);line-height:1.45}
+.about p+p{margin-top:16px}
+.about .refs{font-family:var(--sans);font-size:16px;color:var(--mute);border-top:1px solid var(--rule);padding-top:16px;margin-top:28px}
+
+/* контакт */
+.contact{background:var(--blue);color:#fff;border-top:0}
+.contact h2{font-size:clamp(44px,9vw,128px);line-height:.95;letter-spacing:-.03em;margin-bottom:32px}
+.contact .mail{font-family:var(--serif);font-weight:600;font-size:clamp(26px,4vw,48px);text-decoration:none;border-bottom:2px solid #fff}
+.contact .mail:hover{border-bottom-color:transparent}
+.contact ul{list-style:none;display:flex;gap:26px;flex-wrap:wrap;margin-top:36px}
+.contact ul a{text-decoration:none;font-weight:600}
+.contact ul a:hover{text-decoration:underline}
+footer{padding-block:22px;font-size:14px;color:var(--mute)}
+
+@media (prefers-reduced-motion:no-preference){
+.hero h1{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}}
+@media (max-width:960px){
+.records,.price{grid-template-columns:repeat(2,minmax(0,1fr))}
+.records .rec:first-child{grid-template-columns:calc((100% - 28px)/2) 1fr}
+.steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ab,.two{grid-template-columns:1fr;gap:36px}.about{gap:36px}}
+@media (max-width:620px){
+.wrap{padding-inline:18px}
+.records,.quotes,.price,.steps{grid-template-columns:1fr}
+.avail{display:none}
+.records .rec:first-child{display:block}
+.records .rec:first-child h3{margin-top:14px;font-size:30px}
+#toc li a{grid-template-columns:1fr;gap:4px}
+.about{grid-template-columns:1fr;gap:28px}.about .ph{max-width:340px}}
+</style>
+</head>
+<body id="top">
+
+<header class="top">
+  <div class="wrap">
+    <a class="who" href="#top">Олег Сотников</a>
+    <!-- Статус показывается до даты data-until (включительно), потом сам заменяется на нейтральную подпись -->
+    <span class="avail idle" id="avail" data-text="Свободен для заказов с 10 декабря" data-until="2026-12-10"><i></i><span>Сведение и запись музыки</span></span>
+    <button class="mb" id="open" aria-expanded="false" aria-controls="toc">Меню <b aria-hidden="true"></b></button>
+  </div>
+</header>
+
+<div id="toc" hidden role="dialog" aria-label="Содержание">
+  <div class="wrap">
+    <div class="bar"><span class="who">Содержание</span><button class="mb" id="close">Закрыть ✕</button></div>
+    <ul>
+      <li><a href="#works"><strong>Работы</strong><span>Альбомы и треки, которые я свёл</span></a></li>
+      <li><a href="#video"><strong>Видео</strong><span>REKA Live: живые сессии независимых групп</span></a></li>
+      <li><a href="#before-after"><strong>До и после</strong><span>Послушайте разницу на реальном треке</span></a></li>
+      <li><a href="#reviews"><strong>Отзывы</strong><span>Что говорят артисты и продюсеры</span></a></li>
+      <li><a href="#process"><strong>Как мы работаем</strong><span>От заявки до финальных файлов</span></a></li>
+      <li><a href="#prices"><strong>Стоимость</strong><span>Цены, сроки и количество правок</span></a></li>
+      <li><a href="#faq"><strong>Вопросы</strong><span>Подготовка сессии и ответы на частое</span></a></li>
+      <li><a href="#contact"><strong>Связаться</strong><span>Telegram, почта, VK</span></a></li>
+    </ul>
+  </div>
+</div>
+
+<main>
+  <div class="wrap hero">
+    <h1>Микс, который ведёт слушателя</h1>
+    <p>Каждый инструмент на своём месте, в звуке есть детали, объём и масштаб, а внимание слушателя направлено так же точно, как взгляд на хорошей картине. В такой записи артист звучит убедительно с первой секунды, и к ней хочется возвращаться.</p>
+    <div class="cta">
+      <a class="btn" href="#contact">Отправить трек на оценку</a>
+      <a class="btn alt" href="#works">Послушать работы</a>
+    </div>
+  </div>
+
+  <section id="works">
+    <div class="wrap">
+      <div class="sh"><h2>Работы</h2><span>Нажмите на обложку, чтобы послушать</span></div>
+      <div class="records">
+        <article class="rec">
+          <a class="art" href="https://music.yandex.ru/album/43963688" target="_blank" rel="noopener" aria-label="Слушать: Кафе звездопад / Водохранилище"><img src="images/album7.jpg" alt="Обложка: Телескоп, Кафе звездопад / Водохранилище" loading="lazy" onerror="this.remove()"></a>
+          <div class="txt">
+            <h3>Кафе звездопад / Водохранилище</h3><p class="meta">Телескоп, сингл, 2026, лейбл БЕЗОСТАЯ100</p><p class="note">Запись гитар, вокала и сведение.</p><p class="det">Сравнить исходный черновой микс и итоговое сведение «Водохранилища» можно в блоке «Послушайте разницу».</p>
+            <div class="links"><a href="https://music.yandex.ru/album/43963688" target="_blank" rel="noopener">Яндекс Музыка</a><a href="https://band.link/hPNx7" target="_blank" rel="noopener">Другие площадки</a><a href="#before-after">До и после</a></div>
+          </div>
+        </article>
+        <article class="rec">
+          <a class="art" href="https://music.yandex.ru/album/42182942" target="_blank" rel="noopener" aria-label="Слушать: быть счастливым"><img src="images/album1.jpg" alt="Обложка: Ги́кай, быть счастливым" loading="lazy" onerror="this.remove()"></a>
+          <h3>быть счастливым</h3><p class="meta">Ги́кай, сингл, 2026, лейбл БЕЗОСТАЯ100</p><p class="note">Запись гитар и сведение.</p>
+          <div class="links"><a href="https://music.yandex.ru/album/42182942" target="_blank" rel="noopener">Яндекс Музыка</a></div>
+        </article>
+        <article class="rec">
+          <a class="art" href="https://music.yandex.ru/album/39252916" target="_blank" rel="noopener" aria-label="Слушать: Пламя / Падение"><img src="images/album2.jpg" alt="Обложка: Lake of Ice, Пламя / Падение" loading="lazy" onerror="this.remove()"></a>
+          <h3>Пламя / Падение</h3><p class="meta">Lake of Ice, сингл, 2025, лейбл Suckerpunch</p><p class="note">Запись и сведение.</p><p class="det">Инструменты записаны в «Котельной», вокал на SimpleSound.Studio. Обложка: Артём Алексеев. При участии Attribute.</p>
+          <div class="links"><a href="https://music.yandex.ru/album/39252916" target="_blank" rel="noopener">Яндекс Музыка</a><a href="https://band.link/t9lAI" target="_blank" rel="noopener">Другие площадки</a></div>
+        </article>
+        <article class="rec">
+          <a class="art" href="https://music.yandex.ru/album/37641149" target="_blank" rel="noopener" aria-label="Слушать: Летняя"><img src="images/album3.jpg" alt="Обложка: Питомник, Летняя" loading="lazy" onerror="this.remove()"></a>
+          <h3>Летняя</h3><p class="meta">Питомник, сингл, 2025, лейбл Fuzz and Friendship</p><p class="note">Сведение.</p><p class="det">Запись: телеСТУДИЯ, одри ларсен.</p>
+          <div class="links"><a href="https://music.yandex.ru/album/37641149" target="_blank" rel="noopener">Яндекс Музыка</a><a href="https://band.link/pitomniqueleto" target="_blank" rel="noopener">Другие площадки</a></div>
+        </article>
+        <article class="rec">
+          <a class="art" href="https://music.yandex.ru/album/36290816" target="_blank" rel="noopener" aria-label="Слушать: Самосбывающиеся пророчества"><img src="images/album4.jpg" alt="Обложка: Телескоп, Самосбывающиеся пророчества" loading="lazy" onerror="this.remove()"></a>
+          <h3>Самосбывающиеся пророчества</h3><p class="meta">Телескоп, альбом, 2025</p><p class="note">Запись гитар и вокала, сведение.</p>
+          <div class="links"><a href="https://music.yandex.ru/album/36290816" target="_blank" rel="noopener">Яндекс Музыка</a><a href="https://band.link/FE4DQ" target="_blank" rel="noopener">Другие площадки</a></div>
+        </article>
+        <article class="rec">
+          <a class="art" href="https://music.yandex.ru/album/25643299" target="_blank" rel="noopener" aria-label="Слушать: Failing Better"><img src="images/album5.jpg" alt="Обложка: Forelate, Failing Better" loading="lazy" onerror="this.remove()"></a>
+          <h3>Failing Better</h3><p class="meta">Forelate, альбом, 2023, лейбл Faith Disciplines</p><p class="note">Сведение и мастеринг.</p><p class="det">Эмбиент, индастриал, минимализм, рок и экспериментальная электроника. Обложка: Olga Riefenstahl.</p>
+          <div class="links"><a href="https://music.yandex.ru/album/25643299" target="_blank" rel="noopener">Яндекс Музыка</a><a href="https://band.link/failing_better" target="_blank" rel="noopener">Другие площадки</a></div>
+        </article>
+        <article class="rec">
+          <a class="art" href="https://music.yandex.ru/album/12087166" target="_blank" rel="noopener" aria-label="Слушать: Зола"><img src="images/album6.jpg" alt="Обложка: Фелисет, Зола" loading="lazy" onerror="this.remove()"></a>
+          <h3>Зола</h3><p class="meta">Фелисет, EP, 2020, лейбл MDR</p><p class="note">Запись и сведение.</p>
+          <div class="links"><a href="https://music.yandex.ru/album/12087166" target="_blank" rel="noopener">Яндекс Музыка</a><a href="https://vk.ru/@-152616352-o-zapisi-ep-zola?subtype=primary" target="_blank" rel="noopener">О записи EP</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="video">
+    <div class="wrap">
+      <div class="sh"><h2>Видео</h2><span>REKA Live: живые сессии независимых групп</span></div>
+      <!-- Для каждого видео: в VK Видео нажмите «Поделиться → Код для встраивания», скопируйте адрес из src="..." в data-embed.
+           Постер (необязательно): images/video1.jpg. Чтобы добавить ещё видео, скопируйте блок article целиком. -->
+      <div class="videos">
+        <article class="rec vid" data-embed="https://vk.ru/video_ext.php?oid=-237589216&amp;id=456239055&amp;hash=861de57cbacf5268&amp;hd=4">
+          <div class="frame"><button type="button" class="pb" data-title="WLVS, Правила игры" aria-label="Смотреть: WLVS, Правила игры"><img src="images/video1.jpg" alt="" loading="lazy" onerror="this.remove()"><span aria-hidden="true">▶</span></button></div>
+          <h3>Правила игры</h3><p class="meta">WLVS, REKA Live, 2026</p><p class="note">Запись и сведение звука.</p><p class="det">Видео: съёмочная команда REKA.</p>
+          <div class="links"><a href="https://vkvideo.ru/video-237589216_456239055" target="_blank" rel="noopener">Смотреть на VK Видео</a></div>
+        </article>
+        <article class="rec vid" data-embed="https://vk.ru/video_ext.php?oid=-237589216&amp;id=456239037&amp;hash=5cc996ff95e4540f&amp;hd=4">
+          <div class="frame"><button type="button" class="pb" data-title="DROP STUFF, Весна" aria-label="Смотреть: DROP STUFF, Весна"><img src="images/video2.jpg" alt="" loading="lazy" onerror="this.remove()"><span aria-hidden="true">▶</span></button></div>
+          <h3>Весна</h3><p class="meta">DROP STUFF, REKA Live, 2026</p><p class="note">Запись и сведение звука.</p><p class="det">Видео: съёмочная команда REKA.</p>
+          <div class="links"><a href="https://vkvideo.ru/video-237589216_456239037" target="_blank" rel="noopener">Смотреть на VK Видео</a></div>
+        </article>
+        <article class="rec vid" data-embed="https://vk.ru/video_ext.php?oid=-237589216&amp;id=456239035&amp;hash=5a9d9d907592cece&amp;hd=4">
+          <div class="frame"><button type="button" class="pb" data-title="ТРИ ВТОРЫХ, Рассвет" aria-label="Смотреть: ТРИ ВТОРЫХ, Рассвет"><img src="images/video3.jpg" alt="" loading="lazy" onerror="this.remove()"><span aria-hidden="true">▶</span></button></div>
+          <h3>Рассвет</h3><p class="meta">ТРИ ВТОРЫХ, REKA Live, 2026</p><p class="note">Сведение звука.</p><p class="det">Видео: съёмочная команда REKA.</p>
+          <div class="links"><a href="https://vkvideo.ru/video-237589216_456239035" target="_blank" rel="noopener">Смотреть на VK Видео</a></div>
+        </article>
+        <article class="rec vid" data-embed="https://vk.ru/video_ext.php?oid=-237589216&amp;id=456239031&amp;hash=2e5ed2d08bb52702&amp;hd=4">
+          <div class="frame"><button type="button" class="pb" data-title="БАРОН, Тот самый тип, Лето 16" aria-label="Смотреть: БАРОН, Тот самый тип, Лето 16"><img src="images/video4.jpg" alt="" loading="lazy" onerror="this.remove()"><span aria-hidden="true">▶</span></button></div>
+          <h3>Тот самый тип, Лето 16</h3><p class="meta">БАРОН, REKA Live, 2026</p><p class="note">Запись и сведение звука.</p><p class="det">Видео: съёмочная команда REKA.</p>
+          <div class="links"><a href="https://vkvideo.ru/video-237589216_456239031" target="_blank" rel="noopener">Смотреть на VK Видео</a></div>
+        </article>
+        <article class="rec vid" data-embed="https://vk.ru/video_ext.php?oid=-237589216&amp;id=456239022&amp;hash=0ddc9f5d75a188ce&amp;hd=4">
+          <div class="frame"><button type="button" class="pb" data-title="Kailess, Вечные волны" aria-label="Смотреть: Kailess, Вечные волны"><img src="images/video5.jpg" alt="" loading="lazy" onerror="this.remove()"><span aria-hidden="true">▶</span></button></div>
+          <h3>Вечные волны</h3><p class="meta">Kailess, REKA Live, 2026</p><p class="note">Запись и сведение звука.</p><p class="det">Видео: съёмочная команда REKA.</p>
+          <div class="links"><a href="https://vkvideo.ru/video-237589216_456239022" target="_blank" rel="noopener">Смотреть на VK Видео</a></div>
+        </article>
+        <article class="rec vid" data-embed="https://vk.ru/video_ext.php?oid=-237589216&amp;id=456239021&amp;hash=aa46db521d92a788&amp;hd=4">
+          <div class="frame"><button type="button" class="pb" data-title="МАТЬМАЧЕХА, Парк Хаус" aria-label="Смотреть: МАТЬМАЧЕХА, Парк Хаус"><img src="images/video6.jpg" alt="" loading="lazy" onerror="this.remove()"><span aria-hidden="true">▶</span></button></div>
+          <h3>Парк Хаус</h3><p class="meta">МАТЬМАЧЕХА, REKA Live, 2026</p><p class="note">Запись и сведение звука.</p><p class="det">Видео: съёмочная команда REKA.</p>
+          <div class="links"><a href="https://vkvideo.ru/video-237589216_456239021" target="_blank" rel="noopener">Смотреть на VK Видео</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="before-after">
+    <div class="wrap ab">
+      <div>
+        <h3>Послушайте разницу</h3>
+        <p>Один и тот же трек: исходный черновой микс и моё сведение. Громкость версий приближена друг к другу на слух, чтобы слышна была разница в балансе и пространстве, а не в громкости. Переключаться можно в любой момент, воспроизведение не прерывается.</p>
+      </div>
+      <!-- Файлы: audio/before.mp3 и audio/after.mp3 (одинаковой длины, громкость подобрана на слух: after на 2 дБ громче выровненного по LUFS) -->
+      <div class="player" id="ab" data-before="audio/before.mp3" data-after="audio/after.mp3">
+        <div class="seg" role="group" aria-label="Версия">
+          <button type="button" data-v="before" aria-pressed="true">До</button>
+          <button type="button" data-v="after" aria-pressed="false">После</button>
+        </div>
+        <div class="ctrl">
+          <button type="button" class="play" aria-label="Играть">▶</button>
+          <input type="range" min="0" max="100" value="0" aria-label="Позиция">
+        </div>
+        <small>Телескоп, «Водохранилище», 2026. Запись гитар, вокала и сведение.</small>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <div class="sh"><h2>Отзывы</h2><span>От артистов и продюсеров</span></div>
+      <div class="quotes">
+        <figure class="q"><p>«Олег, это звучит ровно так, как я слышал его у себя в голове, пока я над ним работал. Очень хорошо получилось, спасибо тебе большое!»</p><cite><b>Forelate</b><br>Failing Better, 2023, <a href="https://music.yandex.ru/album/25643299" target="_blank" rel="noopener">слушать</a></cite></figure>
+        <figure class="q"><p>«Давай эту версию оставим, на мой вкус зазвучало „покруглее“, бас стал более выпуклым. Благодарю тебя за работу, мне интересно было работать над этим проектом вместе.»</p><cite><b>Сергей Науменко</b>, «Телескоп»<br>Самосбывающиеся пророчества, 2025, <a href="https://music.yandex.ru/album/36290816" target="_blank" rel="noopener">слушать</a></cite></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="sh"><h2>Как мы работаем</h2><span>Обычно от 3 до 7 дней на трек</span></div>
+      <ol class="steps">
+        <li><h3>Заявка</h3><p>Вы присылаете демо, референсы и пожелания. Я отвечаю по срокам и стоимости.</p></li>
+        <li><h3>Обсуждение и предоплата</h3><p>Разбираем референсы и задачу, фиксируем сроки и правки. Работа начинается после предоплаты 50%.</p></li>
+        <li><h3>Сведение и правки</h3><p>Свожу трек целиком. В стоимость входят правки, их число указано ниже.</p></li>
+        <li><h3>Финальные файлы</h3><p>Отдаю WAV, версии без вокала и инструментал, если они нужны для релиза.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="prices">
+    <div class="wrap">
+      <div class="sh"><h2>Стоимость</h2><span>Цены в рублях, 50% предоплата и 50% после работы</span></div>
+      <!-- Подставьте свои цены и условия -->
+      <div class="price">
+        <div><h3>Трек</h3><p class="sum">от 14 000 ₽</p><p>Сведение одной песни.</p><ul><li>Обсуждение референсов до старта</li><li>3 раунда правок</li><li>Срок: 3–7 дней</li><li>Трек, технически готовый к выгрузке на стриминги</li></ul></div>
+        <div><h3>EP или альбом</h3><p class="sum">от 12 000 ₽ за трек</p><p>Единый звук на весь релиз.</p><ul><li>При заказе от 4 треков</li><li>Правки по всему релизу</li><li>Срок по договорённости</li></ul></div>
+        <div><h3>Срочный заказ</h3><p class="sum">+50%</p><p>Сведение за 48 часов.</p><ul><li>Инструментал и акапелла входят в стоимость</li><li>Мастеринг-инженера порекомендую по желанию</li></ul></div>
+      </div>
+      <p class="fine">Итоговую сумму назову после того, как услышу ваш черновой микс: она зависит от числа дорожек и сложности сессии. После сведения вы получаете трек, технически готовый к выгрузке на стриминги. Если нужен мастеринг как отдельный этап со свежим взглядом со стороны, порекомендую мастеринг-инженера.</p>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap two">
+      <div>
+        <h2>Подготовьте сессию</h2>
+        <ul class="check" style="margin-top:24px">
+          <li>Дорожки в WAV, 24 бит, одной длины, с нулевой точки</li>
+          <li>Черновой микс в том виде, как вы его слышите, со всей обработкой на мастер-шине</li>
+          <li>Референсы (1–3 трека)</li>
+          <li>Темп, тональность и пожелания по звуку</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Вопросы</h2>
+        <div style="margin-top:24px">
+          <details><summary>Сколько правок входит в сведение?</summary><p>Три раунда правок. Мелкие замечания по громкости и балансу не считаются отдельным раундом.</p></details>
+          <details><summary>Делаете ли вы тестовый микс?</summary><p>Нет. Вместо этого можно послушать мои работы и сравнение «до и после», прочитать отзывы и обсудить задачу и референсы до начала работы.</p></details>
+          <details><summary>Как проходит оплата?</summary><p>50% предоплата перед началом работы, остальные 50% после завершения сведения.</p></details>
+          <details><summary>Работаете по договору или NDA?</summary><p>Да, если нужно, подпишем NDA до передачи материала.</p></details>
+          <details><summary>Можно ли свести трек, записанный дома?</summary><p>Да. Важнее чистая запись, чем дорогое оборудование. Если сомневаетесь, пришлите демо, и я скажу, что можно улучшить.</p></details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sh"><h2>Обо мне</h2><span>Сведение, запись, живой звук</span></div>
+      <div class="about">
+        <div class="ph"><img src="images/photo.jpg" alt="Олег Сотников в наушниках" onerror="this.parentNode.remove()"></div>
+        <div>
+          <p>Меня зовут Олег Сотников. Свожу музыку в студии с 2012 года, а с 2014-го ещё и работаю со звуком на концертах (FOH).</p>
+          <p>Для меня хороший микс — это выверенный, натуральный звук на любых устройствах воспроизведения и одновременно захватывающий звуковой пейзаж, в который слушатель может погрузиться на время песни.</p>
+          <p>Звучание в основном формируется при создании исходного материала. Задача микса — не потерять это направление, собрать детали в единую картину и донести её до слушателя в понятном ему виде.</p>
+          <p>Работаю с инди и рок-музыкой. Мне близко звучание классического рока 70–80-х, которое сформировали Pink Floyd, Supertramp, Steely Dan, Toto и Dire Straits, но я не остаюсь в прошлом: с уважением к истории беру лучшее и интерпретирую это в современной форме.</p>
+          <p>Также работаю звукорежиссёром в съёмочной команде REKA: записываю и свожу звук для серии живых видеосессий REKA Live с независимыми группами.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Пришлите трек</h2>
+      <a class="mail" href="https://t.me/olesot" target="_blank" rel="noopener">@olesot в Telegram</a>
+      <ul>
+        <li><a href="mailto:oleg@mixmysong.ru">oleg@mixmysong.ru</a></li>
+        <li><a href="https://vk.ru/olesot" target="_blank" rel="noopener">VK</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">© 2026 Олег Сотников</footer>
+
+<script>
+(function(){
+  var toc=document.getElementById('toc'),op=document.getElementById('open');
+  function show(v){toc.hidden=!v;op.setAttribute('aria-expanded',v);document.body.style.overflow=v?'hidden':'';if(v)document.getElementById('close').focus();else op.focus()}
+  op.onclick=function(){show(true)};
+  document.getElementById('close').onclick=function(){show(false)};
+  toc.addEventListener('click',function(e){if(e.target.closest('li a')){toc.hidden=true;op.setAttribute('aria-expanded',false);document.body.style.overflow=''}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!toc.hidden)show(false)});
+
+  var box=document.getElementById('ab'),b=new Audio(box.dataset.before),a=new Audio(box.dataset.after);
+  var btn=box.querySelector('.play'),rng=box.querySelector('input'),tabs=box.querySelectorAll('.seg button');
+  a.muted=true;b.preload=a.preload='metadata';
+  function cur(){return a.muted?b:a}
+  btn.onclick=function(){
+    if(b.paused){a.currentTime=b.currentTime;b.play().catch(function(){});a.play().catch(function(){});btn.textContent='❚❚'}
+    else{a.pause();b.pause();btn.textContent='▶'}
+  };
+  tabs.forEach(function(t){t.onclick=function(){
+    var after=t.dataset.v==='after';a.muted=!after;b.muted=after;
+    tabs.forEach(function(x){x.setAttribute('aria-pressed',x===t)})}});
+  b.ontimeupdate=function(){if(b.duration)rng.value=b.currentTime/b.duration*100;if(Math.abs(a.currentTime-b.currentTime)>.15)a.currentTime=b.currentTime};
+  rng.oninput=function(){if(b.duration){b.currentTime=a.currentTime=rng.value/100*b.duration}};
+  b.onended=function(){btn.textContent='▶';a.pause()};
+})();
+</script>
+<script>
+(function(){
+  // VK-плеер: запуск одним кликом, громкость 100%, после окончания возврат к обложке
+  // (чтобы VK не включал следующее видео сам). Используется JS API VK (js_api=1).
+  var apiDone=false,apiStarted=false,queue=[];
+  function withVK(cb){
+    if(apiDone){cb();return}
+    queue.push(cb);
+    if(apiStarted)return;
+    apiStarted=true;
+    var sc=document.createElement('script');
+    sc.src='https://vk.ru/js/api/videoplayer.js';
+    sc.onload=sc.onerror=function(){apiDone=true;var q=queue;queue=[];q.forEach(function(f){f()})};
+    document.head.appendChild(sc);
+  }
+  function fullVolume(pl){try{pl.setVolume(1);pl.unmute()}catch(e){}}
+  // скрипт API подгружается заранее, чтобы по клику плеер создавался сразу
+  window.addEventListener('load',function(){setTimeout(function(){withVK(function(){})},1000)});
+
+  document.querySelectorAll('.vid').forEach(function(box){
+    var b=box.querySelector('.pb'),fr=box.querySelector('.frame'),src=box.dataset.embed;
+    if(!src){return}
+    box.classList.remove('empty');
+    function play(){
+      var f=document.createElement('iframe');
+      var u=src.replace(/([?&])autoplay=\d&?/,'$1').replace(/[?&]$/,'');
+      f.src=u+'&autoplay=1'+(u.indexOf('js_api=')<0?'&js_api=1':'');
+      f.allow='autoplay; encrypted-media; fullscreen; picture-in-picture; screen-wake-lock';
+      f.allowFullscreen=true;f.title=b.dataset.title||'Видео';
+      fr.classList.add('on');fr.replaceChildren(f);
+      try{
+        if(window.VK&&VK.VideoPlayer){
+          var pl=VK.VideoPlayer(f),done=false;
+          var E=VK.VideoPlayer.Events||{};
+          var m=src.match(/oid=(-?\d+)&id=(\d+)/),mine=m?m[1]+'_'+m[2]:'';
+          // VK не присылает событие окончания: конец определяем по времени,
+          // а если VK подгрузил другое видео (videoId сменился), сразу возвращаем обложку
+          function finish(){
+            if(done)return;done=true;
+            try{pl.destroy()}catch(e){}
+            fr.classList.remove('on');fr.replaceChildren(b);
+          }
+          pl.on(E.INITED||'inited',function(st){
+            if(mine&&st&&st.videoId&&st.videoId!==mine){finish();return}
+            fullVolume(pl);
+          });
+          pl.on(E.STARTED||'started',function(){if(!done)fullVolume(pl)});
+          pl.on(E.ENDED||'ended',finish);
+          pl.on(E.TIME_UPDATE||'timeupdate',function(st){
+            if(st&&st.duration>0&&st.time>0&&st.duration-st.time<=0.3)finish();
+          });
+        }
+      }catch(e){}
+    }
+    b.addEventListener('click',function(){withVK(play)});
+  });
+})();
+</script>
+<script>
+(function(){
+  var a=document.getElementById('avail');
+  if(!a)return;
+  var until=a.dataset.until,text=a.dataset.text;
+  if(until&&text&&new Date()<=new Date(until+'T23:59:59')){
+    a.classList.remove('idle');
+    a.lastElementChild.textContent=text;
+  }
+})();
+</script>
+</body>
+</html>
